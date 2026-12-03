@@ -4,7 +4,7 @@ Personal study notes, architectural deep dives, and runnable code examples on th
 
 ## About This Repository
 
-This repository documents my hands-on journey learning C from first principles—focusing on how data, memory, and types actually behave under the hood.
+This repository documents my hands-on journey learning C from first principles, focusing on how data, memory, and types actually behave under the hood.
 
 - **Book:** *The C Programming Language* (2nd Edition) by Brian W. Kernighan and Dennis M. Ritchie (K&R)
 - **Extended Deep Dives:** Alongside the core book chapters, files include deeper explanations explored through official documentation, online resources, and AI-assisted research out of personal curiosity.
